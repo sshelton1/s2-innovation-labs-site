@@ -97,3 +97,14 @@ dialog::backdrop { background: rgba(0,0,0,.7); }
 
 .tile img { width: 70%; height: 70%; object-fit: contain; display: block; }
 .dlg-side .wordmark { height: 36px; width: auto; align-self: flex-start; }
+
+/* Founder */
+.section-title { font-family: var(--display); font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -.01em; margin: 0 0 32px; }
+.founder { margin-bottom: 96px; }
+.founder-card { display: grid; grid-template-columns: 280px 1fr; gap: 48px; align-items: start; border-top: 1px solid var(--line); padding-top: 32px; }
+.founder-card img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 16px; display: block; }
+.founder-card h3 { font-family: var(--display); font-weight: 500; font-size: 1.8rem; margin: 0 0 6px; }
+.founder-card p { color: var(--ink-soft); font-size: 1.05rem; margin: 0 0 16px; max-width: 62ch; }
+.founder-card .label { margin-bottom: 20px; }
+.founder-links a { color: var(--ink); }
+@media (max-width: 760px) { .founder-card { grid-template-columns: 1fr; gap: 24px; } .founder-card img { max-width: 240px; } }
