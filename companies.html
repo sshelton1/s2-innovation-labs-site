@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0b">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Companies | S2 Innovation Labs</title>
+  <meta name="description" content="Companies built and backed by S2 Innovation Labs.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="S2 Innovation Labs home"><img src="assets/logo-mark.svg" alt=""><span>S2 Innovation Labs</span></a>
+      <nav aria-label="Main">
+        <a href="companies.html" aria-current="page">Companies</a>
+        <a href="about.html">About</a>
+        <a class="pill" href="mailto:sshelton@s2innovationlabs.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1 class="page-title">Companies</h1>
+    <ul class="company-list">
+      <li>
+        <button class="row" type="button" data-open="dlg-milli" aria-haspopup="dialog">
+          <span class="tile" aria-hidden="true"><img src="assets/milli-icon.png" alt=""></span>
+          <span class="name">Milli EdTech</span>
+          <span class="meta"><span class="label">Founded</span><span>2025</span></span>
+          <span class="meta"><span class="label">Stage</span><span>Pre-launch</span></span>
+          <span class="tags"><span class="tag">EdTech</span><span class="tag">Fintech</span></span>
+        </button>
+      </li>
+      <li>
+        <button class="row" type="button" data-open="dlg-verte" aria-haspopup="dialog">
+          <span class="tile" aria-hidden="true"><img src="assets/vertevision-logo.png" alt=""></span>
+          <span class="name">VerteVision</span>
+          <span class="meta"><span class="label">Founded</span><span>2023</span></span>
+          <span class="meta"><span class="label">Stage</span><span>In development</span></span>
+          <span class="tags"><span class="tag">MedTech</span><span class="tag">Imaging</span></span>
+        </button>
+      </li>
+    </ul>
+  </main>
+
+  <dialog id="dlg-milli" aria-labelledby="milli-h">
+    <div class="dlg">
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+      <div class="dlg-side">
+        <span class="tile" aria-hidden="true"><img src="assets/milli-icon.png" alt=""></span>
+        <img class="wordmark" src="assets/milli-wordmark.png" alt="">
+        <h2 id="milli-h">Milli EdTech</h2>
+        <a class="ext" href="https://milliedtech.com" target="_blank" rel="noopener">milliedtech.com <span aria-hidden="true">&#8599;</span></a>
+      </div>
+      <div class="dlg-body">
+        <p class="tagline">Your AI money mentor.</p>
+        <p>Milli is an AI app that helps high school and college students make sense of money. It answers questions about budgeting, credit, first paychecks and student loans in plain language. Milli is coming soon to iPhone.</p>
+        <div class="facts">
+          <div><div class="label">Focus</div><div>Financial literacy</div></div>
+          <div><div class="label">Platform</div><div>iPhone (coming soon)</div></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="dlg-verte" aria-labelledby="verte-h">
+    <div class="dlg">
+      <button class="dlg-close" type="button" aria-label="Close">&times;</button>
+      <div class="dlg-side">
+        <span class="tile" aria-hidden="true"><img src="assets/vertevision-logo.png" alt=""></span>
+        <h2 id="verte-h">VerteVision</h2>
+        <a class="ext" href="https://vertevisionmedical.com" target="_blank" rel="noopener">vertevisionmedical.com <span aria-hidden="true">&#8599;</span></a>
+      </div>
+      <div class="dlg-body">
+        <p class="tagline">Every vertebra. Every degree.</p>
+        <p>Scoliosis is a 3-D deformity, but it is still mostly measured in 2-D. VerteVision measures the axial rotation of each vertebra from 3-D spine scans (intraoperative O-arm and CT), so scoliosis surgeons can see, confirm and document correction before and after surgery.</p>
+        <div class="facts">
+          <div><div class="label">Focus</div><div>Spine imaging and surgery</div></div>
+          <div><div class="label">Website</div><div>Launching soon</div></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span class="yr">2026</span> S2 Innovation Labs</span>
+      <span><a href="companies.html">Companies</a> &middot; <a href="about.html">About</a> &middot; <a href="mailto:sshelton@s2innovationlabs.com">sshelton@s2innovationlabs.com</a></span>
+    </div>
+  </footer>
+  <script>document.querySelectorAll(".yr").forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+  <script>
+    document.querySelectorAll("[data-open]").forEach(function (btn) {
+      btn.addEventListener("click", function () { document.getElementById(btn.dataset.open).showModal(); });
+    });
+    document.querySelectorAll("dialog").forEach(function (d) {
+      d.querySelector(".dlg-close").addEventListener("click", function () { d.close(); });
+      d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+    });
+  </script>
+</body>
+</html>
