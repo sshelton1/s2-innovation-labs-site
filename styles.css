@@ -59,7 +59,7 @@ nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 
   .row { grid-template-columns: 56px 1fr; gap: 8px 16px; }
   .row .tile { grid-row: span 3; }
   .row .meta { flex-direction: row; gap: 8px; }
-  .tags { justify-content: flex-start; }
+  .tags { justify-content: flex-start; grid-column: 2; flex-wrap: wrap; }
 }
 
 /* Company dialog */
