@@ -18,7 +18,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="S2 Innovation Labs home"><img src="assets/logo-mark.svg" alt=""><span>S2 Innovation Labs</span></a>
-      <nav aria-label="Main">
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+        <span class="bar" aria-hidden="true"></span><span class="bar" aria-hidden="true"></span><span class="bar" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" aria-label="Main">
         <a href="companies.html" aria-current="page">Companies</a>
         <a href="about.html">About</a>
         <a class="pill" href="mailto:sshelton@s2innovationlabs.com">Contact</a>
@@ -103,5 +106,6 @@
       d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
     });
   </script>
+  <script src="menu.js"></script>
 </body>
 </html>
