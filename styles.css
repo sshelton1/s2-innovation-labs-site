@@ -95,7 +95,7 @@ dialog::backdrop { background: rgba(0,0,0,.7); }
 .footer-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .site-footer a { color: var(--ink-soft); }
 
-.tile img { width: 70%; height: 70%; object-fit: contain; display: block; }
+.tile img { width: 62%; height: 62%; object-fit: contain; display: block; }
 .dlg-side .wordmark { height: 36px; width: auto; align-self: flex-start; }
 
 /* Founder */
