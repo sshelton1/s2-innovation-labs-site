@@ -127,3 +127,17 @@ dialog::backdrop { background: rgba(0,0,0,.7); }
   .nav-open .menu-toggle .bar:nth-child(2) { opacity: 0; }
   .nav-open .menu-toggle .bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 }
+
+/* Road-to-launch progress */
+.progress { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+.steps { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.steps li { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; font-size: .85rem; line-height: 1.25; color: var(--muted); padding: 0 2px; }
+.steps li::after { content: ""; position: absolute; top: 6px; left: 50%; width: 100%; height: 2px; background: var(--line); }
+.steps li:last-child::after { display: none; }
+.steps li.done::after { background: var(--ink); }
+.dot { position: relative; z-index: 1; width: 14px; height: 14px; border-radius: 50%; background: var(--surface); border: 2px solid var(--line); box-sizing: border-box; flex: none; }
+.steps li.done .dot { background: var(--ink); border-color: var(--ink); }
+.steps li.current .dot { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 4px rgba(124,156,255,.25); }
+.steps li.done, .steps li.current { color: var(--ink); }
+.steps li.current .step-name { font-weight: 600; }
+@media (max-width: 420px) { .steps li { font-size: .75rem; } }
